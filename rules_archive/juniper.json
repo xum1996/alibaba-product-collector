@@ -1,0 +1,71 @@
+{
+  "rule_name": "juniper_switches",
+  "template": "templates/Switches.xlsx",
+  "target_url": "https://www.router-switch.com/juniper-switches-price.html?filter_stock=Yes",
+  "auto_pagination": true,
+  "preserve_filters_on_pagination": true,
+  "in_stock_only": true,
+  "skip_missing_price": true,
+  "skip_zero_price": true,
+  "skip_quote_only": true,
+  "skip_missing_main_image": true,
+  "skip_placeholder_image": true,
+  "main_image_rule": "first_original_detail_gallery_image_only",
+  "image_repository": "xum1996/Images",
+  "image_size": [
+    1254,
+    1254
+  ],
+  "image_fit": "contain_white_no_crop",
+  "image_links": "immutable_Git_commit_raw_URL",
+  "currency": "USD",
+  "source_USD_conversion_multiplier": "1",
+  "source_EUR_conversion_multiplier": "1.09",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "moq_after_rounding": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters_including_spaces": [
+    90,
+    115
+  ],
+  "title_model_first": true,
+  "concise_model_column": "BU",
+  "concise_model_max_characters": 39,
+  "unit_price_column": "BY",
+  "first_tier_price_column": "CD",
+  "MOQ_columns": [
+    "CA",
+    "CC"
+  ],
+  "default_columns": {
+    "AU": "Juniper",
+    "AV": "China",
+    "AY": "No",
+    "AZ": "New"
+  },
+  "unknown_specifications": "leave blank and report; never invent",
+  "placeholder_patterns": [
+    "placeholder",
+    "no-image",
+    "no_image"
+  ],
+  "template_sha256": "8cbc3d20bdba7a0c82241618338656540f0bb1af8defd1d60760db1f3616c636"
+}

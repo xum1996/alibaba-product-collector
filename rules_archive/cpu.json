@@ -1,0 +1,146 @@
+{
+  "auto_pagination": true,
+  "page_size": 100,
+  "preserve_page_size_on_next_page": true,
+  "exchange_rate_mode": "fixed",
+  "fixed_eur_usd": "1.09",
+  "exchange_rate_basis": "fixed_by_user_1_EUR_equals_1.09_USD",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "moq_after_rounding": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "repository": "xum1996/Images",
+  "branch": "main",
+  "link_basis": "raw.githubusercontent.com_with_immutable_commit_sha",
+  "rule_name": "cpu",
+  "template": "templates/CPU.xlsx",
+  "template_sha256": "c8d3f996db5d960600a18269454dbdcbe6b784f7319ef18254a36cdbafedd748",
+  "target_url": "https://geizhals.eu/?cat=cpuamdam4&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu",
+  "scope": "entire_current_target_catalogue_all_CPU_vendors_and_sockets",
+  "socket_filter": null,
+  "repository_prefix": "geizhals/cpu",
+  "images": {
+    "max_per_product": 1,
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain",
+    "background": "white",
+    "allow_upscale": true,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": 0,
+    "duplicate_padding": false
+  },
+  "image_order": "first_original_gallery_image_only",
+  "blank_image_columns": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "O",
+    "P",
+    "Q",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "CB"
+  ],
+  "title_rules": {
+    "min_characters": 90,
+    "max_characters": 115,
+    "count_spaces": true,
+    "full_model_first": true,
+    "independent_brand_removed": true,
+    "forbidden": [
+      "Wholesale",
+      "Bulk Supply",
+      "High Quality",
+      "Best",
+      "Cheap",
+      "Wonderful"
+    ],
+    "forbidden_characters": [
+      "|",
+      "\""
+    ],
+    "concise_model_column": "CA",
+    "concise_model_max_characters": 39
+  },
+  "default_columns": {
+    "AW": "China",
+    "BC": "No",
+    "BD": "New"
+  },
+  "default_value_basis": "User business defaults carried forward; manufacturing origin and fulfilment condition are not individually verified",
+  "field_mapping": {
+    "title": "E",
+    "image": "F",
+    "selling_points": "R",
+    "base_clock": "AR",
+    "processor_brand": "AS",
+    "processor_model": "AT",
+    "core_type": "AU",
+    "brand": "AV",
+    "origin": "AW",
+    "supports_64bit": "AX",
+    "application": "AY",
+    "process": "AZ",
+    "L2_cache": "BA",
+    "L3_cache": "BB",
+    "private_model": "BC",
+    "condition": "BD",
+    "socket": "BE",
+    "virtualization": "BF",
+    "concise_model": "CA",
+    "model_image_leave_blank": "CB",
+    "cores": "CC",
+    "TDP": "CD",
+    "stock": "CE",
+    "unit_price_usd": "CF",
+    "mpn": "CG",
+    "MOQ": "CH",
+    "unit": "CI",
+    "first_tier_quantity": "CJ",
+    "first_tier_unit_price": "CK"
+  },
+  "custom_attribute_rules": {
+    "first_name_column": "BG",
+    "last_value_column": "BZ",
+    "pairs": 10,
+    "name_max_characters": 40,
+    "value_max_characters": 70
+  },
+  "template_constraints": {
+    "process": "Use AZ only for a truthful allowed option; retain unlisted 7nm/5nm/3nm etc. in custom attributes",
+    "L3_cache": "Use BB only for an exact allowed size; retain unlisted 32MB/64MB/96MB etc. in custom attributes",
+    "base_vs_boost": "AR holds base clock; turbo/boost is separate",
+    "physical_cores_vs_threads": "AU/CC hold physical cores; thread count is separate",
+    "virtualization": "BF only from verified source support; do not infer from product name",
+    "unknown_specs": "leave blank and include pending-field report"
+  },
+  "scope_confirmed_by_user": true,
+  "preferred_browser": "Edge"
+}

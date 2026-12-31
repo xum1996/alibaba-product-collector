@@ -1,0 +1,139 @@
+{
+  "name": "cpu",
+  "adapter": "geizhals",
+  "template": "templates/CPU.xlsx",
+  "template_sha256": "c8d3f996db5d960600a18269454dbdcbe6b784f7319ef18254a36cdbafedd748",
+  "targets": [
+    {
+      "series": "cpu",
+      "url": "https://geizhals.eu/?cat=cpuamdam4&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu"
+    }
+  ],
+  "auto_pagination": true,
+  "eur_usd": "1.09",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "minimum_original_usd": 0,
+  "moq": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters": [
+    90,
+    115
+  ],
+  "concise_model_max": 39,
+  "defaults": {
+    "AW": "China",
+    "BC": "No",
+    "BD": "New"
+  },
+  "images": {
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain_white_no_crop",
+    "max_per_product": 1,
+    "order": "first_original_gallery_image_only",
+    "allow_missing": false,
+    "replacement_rule": "first_original_gallery_image_only"
+  },
+  "preferred_browser": "Edge",
+  "image_repository": null,
+  "source_rule": "rules_archive/cpu.json",
+  "column_count": 108,
+  "columns": {
+    "title": "E",
+    "short_model": "CA",
+    "model": "CG",
+    "brand": "AV",
+    "price": "CF",
+    "moq": "CH",
+    "unit": "CI",
+    "tier_quantity": "CJ",
+    "tier_price": "CK"
+  },
+  "custom_start": "BG",
+  "image_columns": [
+    "F"
+  ],
+  "reviewed_parameter_columns": [
+    "R",
+    "AR",
+    "AS",
+    "AT",
+    "AU",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "BA",
+    "BB",
+    "BC",
+    "BD",
+    "BE",
+    "BF",
+    "CC",
+    "CD"
+  ],
+  "blank_columns": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "O",
+    "P",
+    "Q",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "CB",
+    "CE",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CP",
+    "CQ",
+    "CR",
+    "CS",
+    "CT",
+    "CU",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DA",
+    "DB",
+    "DC",
+    "DD"
+  ],
+  "notes": [
+    "User business defaults for origin/condition require actual supply confirmation.",
+    "No historical product counts are treated as current catalogue counts.",
+    "Use your own authorized image repository; public read access does not grant write access."
+  ]
+}

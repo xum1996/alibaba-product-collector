@@ -1,0 +1,35 @@
+[
+  {
+    "model": "DEMO-48X",
+    "source_model": "DEMO-48X",
+    "short_model": "DEMO-48X",
+    "category": "Ethernet Switch",
+    "title": "DEMO-48X Ethernet Switch 48x1GbE RJ45 4x10GbE SFP+ Managed Campus Office Network Infrastructure",
+    "source_price": "1000",
+    "currency": "USD",
+    "source_url": "https://example.com/demo",
+    "captured_at": "EXAMPLE ONLY",
+    "scope_reviewed": true,
+    "specifications_reviewed": true,
+    "gallery_order_verified": true,
+    "price_verified": true,
+    "brand": "Example",
+    "standalone_brands": [
+      "Example"
+    ],
+    "image_urls": [
+      "https://raw.githubusercontent.com/example/images/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/demo.jpg"
+    ],
+    "attributes": {
+      "Port Configuration": "48x1GbE RJ45 + 4x10GbE SFP+"
+    },
+    "fields": {
+      "AX": "48"
+    },
+    "pending": [
+      "Example only; do not upload this demo product",
+      "Actual stock",
+      "Packing weight"
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "auto_pagination": true,
+  "page_size": 100,
+  "preserve_page_size_on_next_page": true,
+  "exchange_rate_mode": "fixed",
+  "fixed_eur_usd": "1.09",
+  "exchange_rate_basis": "fixed_by_user_1_EUR_equals_1.09_USD",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "moq_after_rounding": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "repository": "xum1996/Images",
+  "branch": "main",
+  "link_basis": "raw.githubusercontent.com_with_immutable_commit_sha",
+  "rule_name": "hdd",
+  "target_url": "https://geizhals.eu/?cat=hde7s&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu",
+  "brand": "ALL",
+  "template": "templates/HDD.xlsx",
+  "template_sha256": "f26520188b80df1512e4cdcb4cfbd43c207f3a52eb26ae2b9876a356a4eaf492",
+  "repository_prefix": "geizhals/hdd",
+  "images": {
+    "max_per_product": 1,
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain",
+    "background": "white",
+    "allow_upscale": true,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": 0,
+    "duplicate_padding": false
+  },
+  "image_order": "first_original_gallery_image_only",
+  "blank_image_columns": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "CO",
+    "CQ",
+    "CS"
+  ],
+  "default_columns": {
+    "AY": "China",
+    "BJ": "No",
+    "BK": "New",
+    "BF": "New",
+    "AU": "HDD",
+    "AV": "Internal",
+    "CT": "HDD",
+    "BR": "No",
+    "BC": "No"
+  },
+  "title_rules": {
+    "min_characters": 90,
+    "max_characters": 115,
+    "count_spaces": true,
+    "full_model_first": true,
+    "independent_brand_removed": true,
+    "forbidden": [
+      "Wholesale",
+      "Bulk Supply",
+      "High Quality",
+      "Best",
+      "Cheap",
+      "Wonderful"
+    ],
+    "forbidden_characters": [
+      "|",
+      "\""
+    ],
+    "concise_model_column": "AW",
+    "concise_model_max_characters": 39
+  },
+  "allow_missing_images": true,
+  "field_mapping": {
+    "title": "E",
+    "image": "F",
+    "model": "AW",
+    "brand": "AX",
+    "capacity": "CP",
+    "interface": "AT",
+    "interface_rate": "BE",
+    "rpm": "BP",
+    "cache": "BA",
+    "form_factor": "BO",
+    "unit_price_usd": "CV",
+    "mpn": "CW",
+    "moq": "CX",
+    "unit": "CY",
+    "first_tier_quantity": "CZ",
+    "first_tier_unit_price": "DA",
+    "capacity_category": "BD"
+  },
+  "bundle_pricing": "source price per complete set; do not divide; unit Set/Sets",
+  "template_constraints": {
+    "noise_dropdown_is_incorrect": "leave BG blank and store factual noise in custom attributes",
+    "exact_capacity_column": "CP",
+    "fixed_capacity_column": "BD: exact allowed choice or Other",
+    "custom_attribute_name_max_characters": 40,
+    "custom_attribute_value_max_characters": 70,
+    "max_custom_attributes": 10,
+    "missing_source_values": "leave blank and report; do not fabricate"
+  }
+}

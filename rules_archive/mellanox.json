@@ -1,0 +1,102 @@
+{
+  "rule_name": "mellanox_switches",
+  "template": "templates/Switches.xlsx",
+  "auto_pagination": true,
+  "preserve_filters_on_pagination": true,
+  "in_stock_only": false,
+  "skip_missing_price": true,
+  "skip_zero_price": true,
+  "skip_quote_only": true,
+  "skip_missing_main_image": false,
+  "skip_placeholder_image": false,
+  "main_image_rule": "first_original_detail_gallery_image; replace missing, placeholder, logo, packaging, or component-only image with same-series product body main image; preserve provenance",
+  "image_repository": "xum1996/Images",
+  "image_size": [
+    1254,
+    1254
+  ],
+  "image_fit": "contain_white_no_crop",
+  "image_links": "immutable_Git_commit_raw_URL",
+  "currency": "USD",
+  "source_USD_conversion_multiplier": "1",
+  "source_EUR_conversion_multiplier": "1.09",
+  "discount_multiplier": "0.60",
+  "rounding": "ROUND_HALF_UP",
+  "moq_after_rounding": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters_including_spaces": [
+    90,
+    115
+  ],
+  "title_model_first": true,
+  "concise_model_column": "BU",
+  "concise_model_max_characters": 39,
+  "unit_price_column": "BY",
+  "first_tier_price_column": "CD",
+  "MOQ_columns": [
+    "CA",
+    "CC"
+  ],
+  "default_columns": {
+    "AU": "NVIDIA Mellanox",
+    "AV": "China",
+    "AY": "No",
+    "AZ": "New"
+  },
+  "unknown_specifications": "leave blank and report; never invent",
+  "placeholder_patterns": [
+    "placeholder",
+    "no-image",
+    "no_image"
+  ],
+  "template_sha256": "8cbc3d20bdba7a0c82241618338656540f0bb1af8defd1d60760db1f3616c636",
+  "targets": [
+    {
+      "series": "Mellanox",
+      "url": "https://www.router-switch.com/mellanox-switches-price.html?product_list_dir=desc&product_list_limit=25&product_list_order=price",
+      "stock_only": false
+    }
+  ],
+  "complete_model_basis": "source_SKU_preserve_equals_suffix",
+  "allowed_categories": [
+    "Ethernet Switch",
+    "InfiniBand Switch",
+    "InfiniBand Switch Chassis",
+    "Switch Power Supply"
+  ],
+  "minimum_original_usd": 500,
+  "missing_main_image": "same_series_substitute_with_provenance",
+  "collection_mode": "normal_Edge_background_public_fetch",
+  "include_switch_chassis": true,
+  "replace_packaging_or_accessory_main_images": true,
+  "replacement_prefer_same_product_type": true,
+  "replacement_image_categories": [
+    "missing",
+    "placeholder",
+    "brand_logo",
+    "packaging",
+    "standalone_component_when_target_is_switch_or_chassis"
+  ],
+  "include_fabric_extenders": false,
+  "exclude_kvm": true,
+  "exclude_kmm_console": true,
+  "exclude_metrox": true,
+  "exclude_infiniband_routers": true
+}

@@ -1,0 +1,136 @@
+{
+  "name": "gpu_msi",
+  "adapter": "geizhals",
+  "template": "templates/GPU.xlsx",
+  "template_sha256": null,
+  "targets": [
+    {
+      "series": "MSI",
+      "url": "https://geizhals.eu/?cat=gra16_512&xf=7832_MSI&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu"
+    }
+  ],
+  "auto_pagination": true,
+  "eur_usd": "1.09",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "minimum_original_usd": 0,
+  "moq": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters": [
+    90,
+    115
+  ],
+  "concise_model_max": 39,
+  "defaults": {
+    "AV": "China",
+    "AW": "Desktop",
+    "BG": "No",
+    "BH": "New"
+  },
+  "images": {
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain_white_no_crop",
+    "max_per_product": 6,
+    "order": "last_to_first_then_take_up_to_6",
+    "allow_missing": false,
+    "replacement_rule": "first_original_gallery_image_only"
+  },
+  "preferred_browser": "Edge",
+  "image_repository": null,
+  "source_rule": "rules_archive/gpu_msi.json",
+  "column_count": 111,
+  "columns": {
+    "title": "E",
+    "short_model": "CF",
+    "model": "CD",
+    "mpn": "CJ",
+    "brand": "AU",
+    "price": "CI",
+    "moq": "CK",
+    "unit": "CL",
+    "tier_quantity": "CM",
+    "tier_price": "CN"
+  },
+  "custom_start": "BI",
+  "image_columns": [
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+  ],
+  "reviewed_parameter_columns": [
+    "R",
+    "AR",
+    "AS",
+    "AT",
+    "AV",
+    "AW",
+    "AX",
+    "AY",
+    "AZ",
+    "BA",
+    "BB",
+    "BC",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "CG",
+    "CH"
+  ],
+  "blank_columns": [
+    "L",
+    "M",
+    "O",
+    "P",
+    "Q",
+    "CO",
+    "CP",
+    "CQ",
+    "CR",
+    "CS",
+    "CT",
+    "CU",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DA",
+    "DB",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG"
+  ],
+  "copy_columns": {
+    "CE": "F"
+  },
+  "notes": [
+    "User business defaults for origin/condition require actual supply confirmation.",
+    "No historical product counts are treated as current catalogue counts.",
+    "Use your own authorized image repository; public read access does not grant write access."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "target_url": "https://geizhals.eu/?cat=gra16_512&xf=7832_GIGABYTE&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu",
+  "brand": "GIGABYTE",
+  "auto_pagination": true,
+  "page_size": 100,
+  "preserve_page_size_on_next_page": true,
+  "exchange_rate_mode": "fixed",
+  "fixed_eur_usd": "1.09",
+  "exchange_rate_basis": "fixed_by_user_1_EUR_equals_1.09_USD",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "moq_after_rounding": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "default_columns": {
+    "AV": "China",
+    "AW": "Desktop",
+    "BG": "No",
+    "BH": "New"
+  },
+  "copy_columns": {
+    "CE": "F"
+  },
+  "images": {
+    "max_per_product": 6,
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain",
+    "background": "white",
+    "allow_upscale": true,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": 0,
+    "duplicate_padding": false
+  },
+  "repository": "xum1996/Images",
+  "branch": "main",
+  "repository_prefix": "geizhals/gigabyte",
+  "link_basis": "raw.githubusercontent.com_with_immutable_commit_sha",
+  "include_mpn_in_model": true,
+  "include_mpn_in_title": true
+}

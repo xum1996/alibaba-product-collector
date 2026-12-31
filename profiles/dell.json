@@ -1,0 +1,137 @@
+{
+  "name": "dell",
+  "adapter": "router-switch",
+  "template": "templates/Switches.xlsx",
+  "template_sha256": "8cbc3d20bdba7a0c82241618338656540f0bb1af8defd1d60760db1f3616c636",
+  "targets": [
+    {
+      "series": "Dell",
+      "url": "https://www.router-switch.com/dell-switches-price.html?product_list_limit=25&product_list_order=price&product_list_dir=desc",
+      "stock_only": false
+    }
+  ],
+  "auto_pagination": true,
+  "eur_usd": "1.09",
+  "discount_multiplier": "0.60",
+  "rounding": "ROUND_HALF_UP",
+  "minimum_original_usd": 500,
+  "moq": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters": [
+    90,
+    115
+  ],
+  "concise_model_max": 39,
+  "defaults": {
+    "AU": "Dell",
+    "AV": "China",
+    "AY": "No",
+    "AZ": "New"
+  },
+  "images": {
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain_white_no_crop",
+    "max_per_product": 1,
+    "order": "first_original_gallery_image_only",
+    "allow_missing": false,
+    "replacement_rule": "first_original_detail_gallery_image; replace missing, placeholder, logo, packaging, or component-only image with same-series product body main image; preserve provenance"
+  },
+  "preferred_browser": "Edge",
+  "image_repository": null,
+  "source_rule": "rules_archive/dell.json",
+  "column_count": 101,
+  "columns": {
+    "title": "E",
+    "short_model": "BU",
+    "model": "BZ",
+    "brand": "AU",
+    "price": "BY",
+    "moq": "CA",
+    "unit": "CB",
+    "tier_quantity": "CC",
+    "tier_price": "CD"
+  },
+  "custom_start": "BA",
+  "image_columns": [
+    "F"
+  ],
+  "reviewed_parameter_columns": [
+    "R",
+    "AR",
+    "AS",
+    "AT",
+    "AV",
+    "AW",
+    "AX",
+    "AZ"
+  ],
+  "blank_columns": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "O",
+    "P",
+    "Q",
+    "BW",
+    "BX",
+    "CE",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CJ",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CP",
+    "CQ",
+    "CR",
+    "CS",
+    "CT",
+    "CU",
+    "CV",
+    "CW"
+  ],
+  "allowed_categories": [
+    "Ethernet Switch",
+    "Modular Switch Chassis",
+    "Switch Power Supply"
+  ],
+  "scope_rules": {
+    "in_stock_only": false,
+    "skip_missing_main_image": false,
+    "include_switch_chassis": true,
+    "include_fabric_extenders": false,
+    "exclude_kvm": true,
+    "exclude_kmm_console": true
+  },
+  "notes": [
+    "User business defaults for origin/condition require actual supply confirmation.",
+    "No historical product counts are treated as current catalogue counts.",
+    "Use your own authorized image repository; public read access does not grant write access."
+  ]
+}

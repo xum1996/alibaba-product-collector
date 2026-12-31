@@ -1,0 +1,153 @@
+{
+  "name": "hdd",
+  "adapter": "geizhals",
+  "template": "templates/HDD.xlsx",
+  "template_sha256": "f26520188b80df1512e4cdcb4cfbd43c207f3a52eb26ae2b9876a356a4eaf492",
+  "targets": [
+    {
+      "series": "ALL",
+      "url": "https://geizhals.eu/?cat=hde7s&pagesize=100&promode=false&hloc=at&hloc=de&hloc=eu"
+    }
+  ],
+  "auto_pagination": true,
+  "eur_usd": "1.09",
+  "discount_multiplier": "0.70",
+  "rounding": "ROUND_HALF_UP",
+  "minimum_original_usd": 0,
+  "moq": [
+    {
+      "max_usd": 50,
+      "quantity": 100
+    },
+    {
+      "max_usd": 100,
+      "quantity": 50
+    },
+    {
+      "max_usd": 1000,
+      "quantity": 10
+    },
+    {
+      "max_usd": null,
+      "quantity": 2
+    }
+  ],
+  "additional_price_tiers": false,
+  "title_characters": [
+    90,
+    115
+  ],
+  "concise_model_max": 39,
+  "defaults": {
+    "AY": "China",
+    "BJ": "No",
+    "BK": "New",
+    "BF": "New",
+    "AU": "HDD",
+    "AV": "Internal",
+    "CT": "HDD",
+    "BR": "No",
+    "BC": "No"
+  },
+  "images": {
+    "width": 1254,
+    "height": 1254,
+    "fit": "contain_white_no_crop",
+    "max_per_product": 1,
+    "order": "first_original_gallery_image_only",
+    "allow_missing": true,
+    "replacement_rule": "first_original_gallery_image_only"
+  },
+  "preferred_browser": "Edge",
+  "image_repository": null,
+  "source_rule": "rules_archive/hdd.json",
+  "column_count": 124,
+  "columns": {
+    "title": "E",
+    "short_model": "AW",
+    "model": "CW",
+    "brand": "AX",
+    "price": "CV",
+    "moq": "CX",
+    "unit": "CY",
+    "tier_quantity": "CZ",
+    "tier_price": "DA"
+  },
+  "custom_start": "BT",
+  "image_columns": [
+    "F"
+  ],
+  "reviewed_parameter_columns": [
+    "S",
+    "AS",
+    "AT",
+    "AU",
+    "AV",
+    "AY",
+    "AZ",
+    "BA",
+    "BB",
+    "BC",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BK",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BP",
+    "BQ",
+    "BR",
+    "BS",
+    "CP",
+    "CR",
+    "CT"
+  ],
+  "blank_columns": [
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "CO",
+    "CQ",
+    "CS",
+    "CU",
+    "DB",
+    "DC",
+    "DD",
+    "DE",
+    "DF",
+    "DG",
+    "DH",
+    "DI",
+    "DJ",
+    "DK",
+    "DL",
+    "DM",
+    "DN",
+    "DO",
+    "DP",
+    "DQ",
+    "DR",
+    "DS",
+    "DT"
+  ],
+  "notes": [
+    "User business defaults for origin/condition require actual supply confirmation.",
+    "No historical product counts are treated as current catalogue counts.",
+    "Use your own authorized image repository; public read access does not grant write access."
+  ]
+}
